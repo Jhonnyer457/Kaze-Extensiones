@@ -2,13 +2,13 @@
   "id": "latanime",
   "name": "Latanime",
   "category": "ANIME",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "domains": [
     "https://latanime.org/"
   ],
   "fallbackStrategy": "sequential_timeout",
   "routes": {
-    "search": "/?s={query}",
+    "search": "/buscar?q={query}",
     "episode": "/ver/{slug}-{episode}"
   },
   "extractor": {
@@ -17,5 +17,7 @@
       ".m3u8",
       ".mp4"
     ]
-  }
+  },
+  "icon": "https://raw.githubusercontent.com/Jhonnyer457/Kaze-Extensiones/main/icons/latanime.png",
+  "timeoutMs": 12000
 }

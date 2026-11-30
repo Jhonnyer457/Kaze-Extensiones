@@ -2,7 +2,7 @@
   "id": "inkapelis",
   "name": "Inkapelis",
   "category": "MOVIES_SERIES",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "domains": [
     "https://inkapelis.cyou/",
     "https://inkapelis.buzz/",
@@ -24,5 +24,7 @@
       ".m3u8",
       ".mp4"
     ]
-  }
+  },
+  "icon": "https://raw.githubusercontent.com/Jhonnyer457/Kaze-Extensiones/main/icons/inkapelis.png",
+  "timeoutMs": 12000
 }

@@ -2,7 +2,7 @@
   "id": "henaojara",
   "name": "Henaojara",
   "category": "ANIME",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "domains": [
     "https://ww1.henaojara.net/"
   ],
@@ -17,5 +17,7 @@
       ".m3u8",
       ".mp4"
     ]
-  }
+  },
+  "icon": "https://raw.githubusercontent.com/Jhonnyer457/Kaze-Extensiones/main/icons/henaojara.png",
+  "timeoutMs": 12000
 }

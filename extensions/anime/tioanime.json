@@ -2,13 +2,13 @@
   "id": "tioanime",
   "name": "Tío Anime",
   "category": "ANIME",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "domains": [
     "https://tioanime.com/"
   ],
   "fallbackStrategy": "sequential_timeout",
   "routes": {
-    "search": "/?s={query}",
+    "search": "/directorio?q={query}",
     "episode": "/ver/{slug}-{episode}"
   },
   "extractor": {
@@ -17,5 +17,7 @@
       ".m3u8",
       ".mp4"
     ]
-  }
+  },
+  "icon": "https://raw.githubusercontent.com/Jhonnyer457/Kaze-Extensiones/main/icons/tioanime.png",
+  "timeoutMs": 12000
 }

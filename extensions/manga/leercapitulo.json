@@ -2,7 +2,7 @@
   "id": "leercapitulo",
   "name": "LeerCapitulo",
   "category": "MANGA",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "domains": [
     "https://www.leercapitulo.co/"
   ],
@@ -17,5 +17,7 @@
       "data-src",
       "src"
     ]
-  }
+  },
+  "icon": "https://raw.githubusercontent.com/Jhonnyer457/Kaze-Extensiones/main/icons/leercapitulo.png",
+  "timeoutMs": 12000
 }

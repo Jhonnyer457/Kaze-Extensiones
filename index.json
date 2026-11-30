@@ -1,72 +1,78 @@
 {
   "repo": "https://github.com/Jhonnyer457/Kaze-Extensiones",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "extensions": [
     {
       "id": "henaojara",
       "name": "Henaojara",
       "category": "ANIME",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "domains": [
         "https://ww1.henaojara.net/"
       ],
-      "script": "extensions/anime/henaojara.json"
+      "icon": "https://raw.githubusercontent.com/Jhonnyer457/Kaze-Extensiones/main/icons/henaojara.png",
+      "definitionPath": "extensions/anime/henaojara.json"
     },
     {
       "id": "tioanime",
       "name": "Tío Anime",
       "category": "ANIME",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "domains": [
         "https://tioanime.com/"
       ],
-      "script": "extensions/anime/tioanime.json"
+      "icon": "https://raw.githubusercontent.com/Jhonnyer457/Kaze-Extensiones/main/icons/tioanime.png",
+      "definitionPath": "extensions/anime/tioanime.json"
     },
     {
       "id": "animeninja",
       "name": "AnimeNinja",
       "category": "ANIME",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "domains": [
-        "https://ww4.animeonline.ninja/inicio/"
+        "https://ww4.animeonline.ninja/"
       ],
-      "script": "extensions/anime/animeninja.json"
+      "icon": "https://raw.githubusercontent.com/Jhonnyer457/Kaze-Extensiones/main/icons/animeninja.png",
+      "definitionPath": "extensions/anime/animeninja.json"
     },
     {
       "id": "animeav1",
       "name": "AnimeAV1",
       "category": "ANIME",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "domains": [
         "https://animeav1.com/"
       ],
-      "script": "extensions/anime/animeav1.json"
+      "icon": "https://raw.githubusercontent.com/Jhonnyer457/Kaze-Extensiones/main/icons/animeav1.png",
+      "definitionPath": "extensions/anime/animeav1.json"
     },
     {
       "id": "latanime",
       "name": "Latanime",
       "category": "ANIME",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "domains": [
         "https://latanime.org/"
       ],
-      "script": "extensions/anime/latanime.json"
+      "icon": "https://raw.githubusercontent.com/Jhonnyer457/Kaze-Extensiones/main/icons/latanime.png",
+      "definitionPath": "extensions/anime/latanime.json"
     },
     {
       "id": "animelhd",
       "name": "AnimeLHD",
       "category": "ANIME",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "domains": [
-        "https://www.animelatinohd.com/latinos"
+        "https://www.animelatinohd.com/"
       ],
-      "script": "extensions/anime/animelhd.json"
+      "icon": "https://raw.githubusercontent.com/Jhonnyer457/Kaze-Extensiones/main/icons/animelhd.png",
+      "definitionPath": "extensions/anime/animelhd.json"
     },
     {
       "id": "inkapelis",
       "name": "Inkapelis",
       "category": "MOVIES_SERIES",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "domains": [
         "https://inkapelis.cyou/",
         "https://inkapelis.buzz/",
@@ -77,37 +83,42 @@
         "https://inkapelis.cfd/",
         "https://inkapelis.mom/"
       ],
-      "script": "extensions/movies_series/inkapelis.json"
+      "icon": "https://raw.githubusercontent.com/Jhonnyer457/Kaze-Extensiones/main/icons/inkapelis.png",
+      "definitionPath": "extensions/movies_series/inkapelis.json"
     },
     {
       "id": "mangain",
       "name": "Manga.In",
       "category": "MANGA",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "domains": [
         "https://m440.in/"
       ],
-      "script": "extensions/manga/mangain.json"
+      "icon": "https://raw.githubusercontent.com/Jhonnyer457/Kaze-Extensiones/main/icons/mangain.png",
+      "definitionPath": "extensions/manga/mangain.json"
     },
     {
       "id": "leercapitulo",
       "name": "LeerCapitulo",
       "category": "MANGA",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "domains": [
         "https://www.leercapitulo.co/"
       ],
-      "script": "extensions/manga/leercapitulo.json"
+      "icon": "https://raw.githubusercontent.com/Jhonnyer457/Kaze-Extensiones/main/icons/leercapitulo.png",
+      "definitionPath": "extensions/manga/leercapitulo.json"
     },
     {
       "id": "mangasoni",
       "name": "MangasOni",
       "category": "MANGA",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "domains": [
         "https://manga-oni.com/"
       ],
-      "script": "extensions/manga/mangasoni.json"
+      "icon": "https://raw.githubusercontent.com/Jhonnyer457/Kaze-Extensiones/main/icons/mangasoni.png",
+      "definitionPath": "extensions/manga/mangasoni.json"
     }
-  ]
+  ],
+  "icon": "https://raw.githubusercontent.com/Jhonnyer457/Kaze-Extensiones/main/Kaze-Github.jpg"
 }

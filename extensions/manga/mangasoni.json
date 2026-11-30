@@ -2,7 +2,7 @@
   "id": "mangasoni",
   "name": "MangasOni",
   "category": "MANGA",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "domains": [
     "https://manga-oni.com/"
   ],
@@ -17,5 +17,7 @@
       "data-src",
       "src"
     ]
-  }
+  },
+  "icon": "https://raw.githubusercontent.com/Jhonnyer457/Kaze-Extensiones/main/icons/mangasoni.png",
+  "timeoutMs": 12000
 }
