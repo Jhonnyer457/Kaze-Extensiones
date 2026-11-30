@@ -1,0 +1,113 @@
+{
+  "repo": "https://github.com/Jhonnyer457/Kaze-Extensiones",
+  "version": "1.1.0",
+  "extensions": [
+    {
+      "id": "henaojara",
+      "name": "Henaojara",
+      "category": "ANIME",
+      "version": "1.0.0",
+      "domains": [
+        "https://ww1.henaojara.net/"
+      ],
+      "script": "extensions/anime/henaojara.json"
+    },
+    {
+      "id": "tioanime",
+      "name": "Tío Anime",
+      "category": "ANIME",
+      "version": "1.0.0",
+      "domains": [
+        "https://tioanime.com/"
+      ],
+      "script": "extensions/anime/tioanime.json"
+    },
+    {
+      "id": "animeninja",
+      "name": "AnimeNinja",
+      "category": "ANIME",
+      "version": "1.0.0",
+      "domains": [
+        "https://ww4.animeonline.ninja/inicio/"
+      ],
+      "script": "extensions/anime/animeninja.json"
+    },
+    {
+      "id": "animeav1",
+      "name": "AnimeAV1",
+      "category": "ANIME",
+      "version": "1.0.0",
+      "domains": [
+        "https://animeav1.com/"
+      ],
+      "script": "extensions/anime/animeav1.json"
+    },
+    {
+      "id": "latanime",
+      "name": "Latanime",
+      "category": "ANIME",
+      "version": "1.0.0",
+      "domains": [
+        "https://latanime.org/"
+      ],
+      "script": "extensions/anime/latanime.json"
+    },
+    {
+      "id": "animelhd",
+      "name": "AnimeLHD",
+      "category": "ANIME",
+      "version": "1.0.0",
+      "domains": [
+        "https://www.animelatinohd.com/latinos"
+      ],
+      "script": "extensions/anime/animelhd.json"
+    },
+    {
+      "id": "inkapelis",
+      "name": "Inkapelis",
+      "category": "MOVIES_SERIES",
+      "version": "1.0.0",
+      "domains": [
+        "https://inkapelis.cyou/",
+        "https://inkapelis.buzz/",
+        "https://inkapelis.lol/",
+        "https://inkapelis.shop/",
+        "https://inkapelis.click/",
+        "https://inkapelis.baby/",
+        "https://inkapelis.cfd/",
+        "https://inkapelis.mom/"
+      ],
+      "script": "extensions/movies_series/inkapelis.json"
+    },
+    {
+      "id": "mangain",
+      "name": "Manga.In",
+      "category": "MANGA",
+      "version": "1.0.0",
+      "domains": [
+        "https://m440.in/"
+      ],
+      "script": "extensions/manga/mangain.json"
+    },
+    {
+      "id": "leercapitulo",
+      "name": "LeerCapitulo",
+      "category": "MANGA",
+      "version": "1.0.0",
+      "domains": [
+        "https://www.leercapitulo.co/"
+      ],
+      "script": "extensions/manga/leercapitulo.json"
+    },
+    {
+      "id": "mangasoni",
+      "name": "MangasOni",
+      "category": "MANGA",
+      "version": "1.0.0",
+      "domains": [
+        "https://manga-oni.com/"
+      ],
+      "script": "extensions/manga/mangasoni.json"
+    }
+  ]
+}

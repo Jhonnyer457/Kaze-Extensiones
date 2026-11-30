@@ -1,0 +1,21 @@
+{
+  "id": "animeninja",
+  "name": "AnimeNinja",
+  "category": "ANIME",
+  "version": "1.0.0",
+  "domains": [
+    "https://ww4.animeonline.ninja/inicio/"
+  ],
+  "fallbackStrategy": "sequential_timeout",
+  "routes": {
+    "search": "/?s={query}",
+    "episode": "/episodio/{slug}-{episode}/"
+  },
+  "extractor": {
+    "serversSelector": "iframe, video source, a[data-video], .server-item",
+    "streamPatterns": [
+      ".m3u8",
+      ".mp4"
+    ]
+  }
+}

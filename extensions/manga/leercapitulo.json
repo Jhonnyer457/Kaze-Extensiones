@@ -1,0 +1,21 @@
+{
+  "id": "leercapitulo",
+  "name": "LeerCapitulo",
+  "category": "MANGA",
+  "version": "1.0.0",
+  "domains": [
+    "https://www.leercapitulo.co/"
+  ],
+  "fallbackStrategy": "sequential_timeout",
+  "routes": {
+    "search": "/?s={query}",
+    "chapter": "/manga/{slug}/capitulo-{chapter}/"
+  },
+  "extractor": {
+    "pagesSelector": "img.wp-manga-chapter-img, .reading-content img, img[data-src]",
+    "imageAttributes": [
+      "data-src",
+      "src"
+    ]
+  }
+}

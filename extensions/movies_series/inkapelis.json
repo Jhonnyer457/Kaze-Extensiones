@@ -1,0 +1,28 @@
+{
+  "id": "inkapelis",
+  "name": "Inkapelis",
+  "category": "MOVIES_SERIES",
+  "version": "1.0.0",
+  "domains": [
+    "https://inkapelis.cyou/",
+    "https://inkapelis.buzz/",
+    "https://inkapelis.lol/",
+    "https://inkapelis.shop/",
+    "https://inkapelis.click/",
+    "https://inkapelis.baby/",
+    "https://inkapelis.cfd/",
+    "https://inkapelis.mom/"
+  ],
+  "fallbackStrategy": "auto_domain_rotation",
+  "routes": {
+    "search": "/?s={query}",
+    "watch": "/{slug}/"
+  },
+  "extractor": {
+    "serversSelector": "iframe, .player-option, video source",
+    "streamPatterns": [
+      ".m3u8",
+      ".mp4"
+    ]
+  }
+}
